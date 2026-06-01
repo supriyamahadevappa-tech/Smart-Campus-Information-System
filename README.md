@@ -99,8 +99,8 @@ The application provides:
 
 # Author
 
-Thrishna Tarun H A
-Tejas M B
+Supriya M 
+Syed Shadab
 
 Department of Computer Science and Design
 
